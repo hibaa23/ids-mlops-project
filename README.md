@@ -10,6 +10,19 @@ python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
 ```
+## Dataset
+
+This project uses the CIC-IDS2017 dataset.
+
+Due to the large size of the CSV files, the dataset is **not stored in this repository**.
+
+You can download it from the official source:
+
+🔗 https://www.unb.ca/cic/datasets/ids-2017.html
+
+After downloading, place the files in:
+
+data/raw/
 
 ## Utilisation
 ```bash
