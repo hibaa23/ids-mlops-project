@@ -1,6 +1,6 @@
 ﻿# IDS MLOps Project
 
-Systeme de detection d'intrusions avec Machine Learning et pipeline MLOps.
+Intrusion Detection System with Machine Learning and MLOps Pipeline.
 
 ## Installation
 ```bash
